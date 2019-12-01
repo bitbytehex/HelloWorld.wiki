@@ -1,0 +1,2 @@
+Welcome to the HelloWorld wiki!# ## ### 
+Asia Millenia plans to move on the Cloud (AWS or MS Azure).
